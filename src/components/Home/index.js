@@ -3,36 +3,51 @@ import {Link} from 'react-router-dom'
 import './index.css'
 
 const Home = () => (
-  <div className="home-bg-container">
-    <h1 className="games-heading">Games</h1>
-    <ul className="game-cards-container">
-      <Link className="game-container" to="/emoji-game">
-        <img
-          src="https://res.cloudinary.com/dccbkv07a/image/upload/v1747040906/Asset_1_4x_1_wxmfue.png"
-          alt="emoji game"
-        />
-        <p className="game-title">Emoji Game</p>
-      </Link>
-      <Link className="game-container" to="/memory-matrix">
-        <p className="game-title">Memory Matrix</p>
-        <img
-          src="https://res.cloudinary.com/dccbkv07a/image/upload/v1747041501/memory_lzmvra.png"
-          alt="memory matrix"
-        />
-      </Link>
-      <Link className="game-container" to="/rock-paper-scissor">
-        <p className="game-title">ROCK PAPER SCISSOR</p>
-        <img
-          src="https://res.cloudinary.com/dccbkv07a/image/upload/v1747041774/Group_7469_n6awqx.png"
-          alt="rock paper scissor"
-        />
-      </Link>
-      <Link className="game-container" to="/card-flip-memory-game">
-        <img
-          src="https://res.cloudinary.com/dccbkv07a/image/upload/v1747041872/animals_dstq39.png"
-          alt="card flip memory game"
-        />
-      </Link>
+  <div className="home-container">
+    <h1 className="main-heading">Games</h1>
+    <ul className="game-cards-list">
+      <li className="game-card">
+        <Link className="game-link" to="/emoji-game">
+          <img
+            className="game-image"
+            src="https://res.cloudinary.com/dzbvm25qt/image/upload/v1743132066/Asset_1_4x_1_shu34u.png"
+            alt="emoji game"
+          />
+          <h2 className="game-title">Emoji Game</h2>
+        </Link>
+      </li>
+
+      <li className="game-card">
+        <Link className="game-link" to="/memory-matrix">
+          <h2 className="game-title styled-game-title">Memory Matrix</h2>
+          <img
+            className="game-image"
+            src="https://res.cloudinary.com/dzbvm25qt/image/upload/v1743132526/memory_mshrxo.png"
+            alt="memory matrix"
+          />
+        </Link>
+      </li>
+
+      <li className="game-card">
+        <Link className="game-link" to="/rock-paper-scissor">
+          <h2 className="game-title styled-game-title">ROCK PAPER SCISSOR</h2>
+          <img
+            className="game-image"
+            src="https://res.cloudinary.com/dzbvm25qt/image/upload/v1743132592/Group_7469_pvelaw.png"
+            alt="rock paper scissor"
+          />
+        </Link>
+      </li>
+
+      <li className="game-card">
+        <Link className="game-link" to="/card-flip-memory-game">
+          <img
+            className="card-flip-game-image"
+            src="https://res.cloudinary.com/dzbvm25qt/image/upload/v1743132658/animals_sjwjud.png"
+            alt="card flip memory game"
+          />
+        </Link>
+      </li>
     </ul>
   </div>
 )
